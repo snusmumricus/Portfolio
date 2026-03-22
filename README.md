@@ -68,3 +68,46 @@ DevOps-инженер с более чем 5 годами опыта в пост
 - Kafka, RabbitMQ
 
 ---
+## 🎓 Education
+
+🎓 Bauman Moscow State Technical University  
+*Information Security*
+
+🎓 Moscow State Pedagogical University  
+*Psychology*
+
+---
+
+## 🌍 Languages
+
+- 🇷🇺 Russian — Native  
+- 🇬🇧 English — B1  
+
+---
+
+## 📈 Key Achievements
+
+- 🚀 Ускорение релизов: **2 недели → 3 дня**
+- 🔧 Построение CI/CD с нуля
+- ☁️ Миграция инфраструктуры в облака
+- 📦 Автоматизация деплоя и инфраструктуры
+
+---
+
+## 📌 Currently Learning
+
+- Machine Learning
+- Data Engineering
+- Highload systems
+
+---
+
+## 🤝 Open To
+
+- Remote DevOps positions
+- Senior / Lead roles
+- Cloud / Platform engineering
+
+---
+
+⭐️ *Feel free to reach out or connect!*

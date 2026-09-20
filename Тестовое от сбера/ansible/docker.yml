@@ -1,0 +1,7 @@
+---
+- hosts: docker
+  become: True
+  gather_facts: yes
+
+  roles:
+  - docker

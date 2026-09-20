@@ -1,0 +1,7 @@
+---
+- hosts: jenkins
+  become: True
+  gather_facts: yes
+
+  roles:
+  - jenkins2

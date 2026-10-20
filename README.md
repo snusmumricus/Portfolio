@@ -1,4 +1,4 @@
-# 👋 Alexander Yatskov
+# 👋 Alexandr Yatskov
 
 **Senior DevOps Engineer | 5+ years DevOps | 20+ years in IT**
 
